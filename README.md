@@ -1,3 +1,5 @@
+![Olale — cabecera de terminal con los proyectos ani-es-rs, control-deck y cheatmaker-rs](./olale-terminal.gif)
+
 # Hola, soy Olale
 
 Desarrollo herramientas pequeñas y directas para Linux, sobre todo en Rust.
