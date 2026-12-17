@@ -1,4 +1,4 @@
-# Hola, soy Olalekan
+# Hola, soy Olale
 
 Desarrollo herramientas pequeñas y directas para Linux, sobre todo en Rust.
 
